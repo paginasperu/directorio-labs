@@ -1,1 +1,3 @@
-Documentación interna en el repositorio privado Docs. Antes de trabajar, consulta su README general y el README y changelog de Directorio Labs.
+# AGENTS
+
+Antes de trabajar, consultar en el repositorio privado de Docs el [índice](https://github.com/paginasperu/docs/blob/main/README.md), la [ficha de Labs](https://github.com/paginasperu/docs/blob/main/agencia/labs/README.md) y el [historial](https://github.com/paginasperu/docs/blob/main/agencia/labs/changelog.md).
